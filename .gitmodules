@@ -5,3 +5,7 @@
 [submodule "glscalibrator"]
 	path = glscalibrator
 	url = https://github.com/fabbiologia/glscalibrator
+[submodule "probGLS"]
+	path = probGLS
+	url = https://github.com/benjamin-merkel/probGLS
+	registered = false
